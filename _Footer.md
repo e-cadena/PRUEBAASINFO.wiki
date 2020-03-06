@@ -1,1 +1,0 @@
-2 commit palindromo ejercicio
